@@ -1,0 +1,179 @@
+🧭 PART 1 — Reframed Personal Brand Summary
+
+You are Naval Kishore, a Senior Product Manager and Product Leader with over 18 years of experience spanning B2B SaaS, B2C consumer platforms, and Gaming industries.
+
+Your journey is a story of transformation:
+
+You began by creating immersive consumer experiences through mobile games and apps at Twist Mobile, mastering engagement, design, and rapid delivery.
+
+You evolved into B2C automation and no-code products, empowering non-technical users with intelligent test automation and visualization tools.
+
+Today, you lead B2B enterprise AI and governance automation platforms that deliver measurable impact across industries.
+
+This progression highlights your 360° understanding of products — from end-user delight to enterprise efficiency — blending creativity, technology, and strategy.
+
+🎨 PART 2 — Theme, Fonts & Aesthetic Refresh
+
+Now that your brand spans creativity and intelligence, your design must reflect dual energy — vibrant meets visionary.
+
+🎨 Theme Colors
+Emotion	Color	Purpose
+Innovation & Intelligence	Deep Navy (#0B1B32)	Primary background for professionalism
+Energy & Creativity	Royal Purple (#6C63FF)	Accent for CTA buttons & highlights
+Trust & Modernity	Electric Cyan (#00E0FF)	Accent gradient for AI & futuristic sections
+Balance & Space	Light Gray (#F5F5F5)	Background for B2C and gaming sections
+
+Visual Tone: Deep, gradient layers — shifting from dark (AI/Enterprise) to light (Gaming/Creative). It tells your story visually.
+
+✍️ Fonts
+
+Headings: Poppins Bold — modern and creative
+
+Body Text: Inter — clean, enterprise-grade
+
+Taglines / Quotes: Raleway Italic — adds design flair
+
+🧩 PART 3 — Website Structure (Reworked with B2C + Gaming)
+1️⃣ Hero Section — The Journey of Innovation
+
+Visual Concept:
+Full-screen split-gradient background: left (deep navy, AI circuits), right (vibrant purple, creative abstract wave).
+
+Content:
+
+“Bridging Creativity and Intelligence Through Product Innovation.”
+I’m Naval Kishore, a Senior Product Manager with 18+ years of experience building scalable AI platforms, no-code automation systems, and high-impact consumer experiences — across B2B, B2C, and Gaming industries.
+
+Buttons:
+
+“Explore My Journey”
+
+“View My Work”
+
+2️⃣ My Story — From Play to Precision
+
+Layout: Horizontal timeline or scroll narrative with 3 stages.
+
+Stage 1: The Creative Foundation (B2C & Gaming)
+
+Began my journey at Twist Mobile, developing HD mobile and iPad games, eSports applications, and VR immersive experiences — reaching thousands of users globally.
+
+Expertise: Consumer behavior, engagement loops, gamification
+
+Impact: Created immersive and visually rich experiences for mass audiences
+
+Stage 2: The Problem-Solver (Automation & No-Code Platforms)
+
+Transitioned to building no-code, AI-powered automation tools like autoMagiQ and data visualization platforms — empowering business users to automate testing and analytics with zero coding.
+
+Impact: Reduced QA efforts by 75% and improved reporting time by 25%
+
+Focus: Accessibility, scalability, and self-service design
+
+Stage 3: The Strategist (Enterprise AI & Governance)
+
+Today, as a Senior Product Manager, I lead the development of AI-powered governance automation and risk intelligence tools like TED — integrating 50+ enterprise systems to streamline decision-making.
+
+Impact: 60% reduction in governance time, 80% faster insights, and AI-driven compliance.
+
+Focus: Strategy, scalability, and executive outcomes
+
+3️⃣ Product Portfolio
+
+Grouped by Domain for Clarity & Design Storytelling
+
+🧠 Enterprise & B2B Platforms
+
+TED — AI-powered Governance Automation & Compliance Suite
+
+Global Integrity Finance (GIF) — FinTech Suite for Real Estate Lending
+
+FlexCount — AI-powered Inventory Auditing Platform for Retail Enterprises
+
+⚙️ B2C & No-Code Platforms
+
+autoMagiQ — No-Code AI Test Automation Platform
+
+Data Visualization Framework — Multi-source KPI visualization tool
+
+🎮 Gaming & Immersive Experiences
+
+VR and eSports Applications — Immersive gaming with motion & interaction
+
+HD Mobile & iPad Games — Cross-platform consumer entertainment
+
+Automated Crypto Trading Platform — Algorithmic trading product bridging consumer tech & finance
+
+Each product card includes:
+
+Brief description
+
+Target audience (Enterprise / Consumer)
+
+Key metrics (efficiency, engagement, revenue impact)
+
+Screenshot or logo visual
+
+4️⃣ Cross-Domain Expertise Section
+
+Headline: “A Product Leader Who Understands All Sides of the Spectrum”
+Layout: 3 columns with icons.
+
+Domain	Strength	Example
+B2B	Strategy, Compliance, Enterprise AI	TED, GIF
+B2C	User Experience, Engagement, No-Code Design	autoMagiQ
+Gaming	Immersion, Creativity, Real-Time Performance	Twist Mobile, VR Apps
+5️⃣ Thought Leadership
+
+Highlight blogs and articles across three domains, showing your depth.
+
+Category	Example Topics
+AI & Enterprise	“Building Trust with AI Governance Frameworks”
+Product Strategy	“Designing No-Code Tools for Non-Technical Users”
+Gaming & UX	“What Gaming Taught Me About User Retention and Experience Design”
+
+(Dynamic filters for domain switching — adds interactivity)
+
+6️⃣ Achievements Section
+
+Visual counter design + badges/logos of companies you’ve built for.
+
+Examples:
+
+18+ Years in Product Management
+
+4 Enterprise Platforms Delivered
+
+6+ B2C Applications Deployed
+
+$10M+ in Client Savings
+
+75% Reduction in Manual QA Efforts
+
+1M+ Consumer App Downloads
+
+7️⃣ Contact & Social Section
+
+Tone: “Let’s Connect and Build Something Visionary.”
+
+📧 n2k.naval@gmail.com
+
+🔗 LinkedIn | Medium | GitHub | Behance (if showcasing design)
+
+📅 Book a Meeting (Calendly)
+
+📄 Download Resume
+
+8️⃣ Footer
+
+Dark theme gradient with your logo or initials: NK
+
+“© 2025 Naval Kishore | Crafting Intelligent and Delightful Products.”
+
+✨ PART 4 — Visual Experience Concept
+Aspect	Style
+Layout Flow	Vertical storytelling — dark (AI/Enterprise) → light (Gaming/Creativity)
+Design Language	Futuristic meets Human — geometric shapes + organic wave lines
+Imagery	Dual-tone overlays (blue/cyan for AI, purple/orange for creativity)
+Animations	Scroll-triggered fades, parallax transitions between B2C/B2B themes
+CTA Buttons	Gradient: Navy → Purple with white text and glowing hover effect
