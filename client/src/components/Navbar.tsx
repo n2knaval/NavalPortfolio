@@ -5,6 +5,7 @@ import ThemeToggle from "./ThemeToggle";
 import { Menu, X } from "lucide-react";
 
 const navItems = [
+  { name: "Skills", href: "#skills" },
   { name: "Story", href: "#story" },
   { name: "Portfolio", href: "#portfolio" },
   { name: "Expertise", href: "#expertise" },

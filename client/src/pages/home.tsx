@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
+import SkillsSection from "@/components/SkillsSection";
 import StoryTimeline from "@/components/StoryTimeline";
 import PortfolioSection from "@/components/PortfolioSection";
 import ExpertiseGrid from "@/components/ExpertiseGrid";
@@ -18,6 +19,9 @@ export default function Home() {
         <HeroSection />
         <StatsCounter />
         <AboutSection />
+        <div id="skills">
+          <SkillsSection />
+        </div>
         <div id="story">
           <StoryTimeline />
         </div>
