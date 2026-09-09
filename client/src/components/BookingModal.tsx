@@ -54,7 +54,11 @@ function toUTCStr(date: Date, slot: string, extraMinutes = 0): string {
     5.5 * 3600000; // subtract IST offset to get UTC
 
   const d = new Date(istMs);
-  return d.toISOString().replace(/[-:.]/g, "").slice(0, 15) + "Z";
+  // Strip everything but digits and the "T" separator to get an iCal UTC stamp.
+  // NOTE: keep this as [^\dT] rather than a class listing dash/colon/dot --
+  // Tailwind's content scanner would read that class as an arbitrary property
+  // and emit invalid CSS.
+  return d.toISOString().replace(/[^\dT]/g, "").slice(0, 15) + "Z";
 }
 
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];

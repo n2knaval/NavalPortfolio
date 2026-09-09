@@ -8,6 +8,15 @@ import { nanoid } from "nanoid";
 
 const viteLogger = createLogger();
 
+// Tailwind v3 utilities carry no source-file info, so Vite's CSS URL-rewrite
+// plugin prints a one-time "did not pass the `from` option" warning. It's
+// harmless here (no url() assets in those utilities); filter just that line.
+const origWarnOnce = viteLogger.warnOnce.bind(viteLogger);
+viteLogger.warnOnce = (msg, options) => {
+  if (msg.includes("did not pass the `from` option")) return;
+  origWarnOnce(msg, options);
+};
+
 export function log(message: string, source = "express") {
   const formattedTime = new Date().toLocaleTimeString("en-US", {
     hour: "numeric",
