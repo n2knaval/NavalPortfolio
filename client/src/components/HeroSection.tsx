@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Download, FolderOpen } from "lucide-react";
+import { ArrowRight, FolderOpen } from "lucide-react";
 import { getYearsOfExperience } from "@/lib/experience";
 import { useLocation } from "wouter";
 
@@ -70,16 +70,6 @@ export default function HeroSection() {
             >
               <FolderOpen className="mr-2 h-5 w-5" />
               My Projects
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 min-w-[200px]"
-              data-testid="button-download-resume"
-              onClick={() => console.log("Download Resume clicked")}
-            >
-              <Download className="mr-2 h-5 w-5" />
-              Download Resume
             </Button>
           </motion.div>
         </motion.div>

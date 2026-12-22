@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Mail, Linkedin, Github, Calendar, Download } from "lucide-react";
+import { Mail, Linkedin, Github, Calendar } from "lucide-react";
 import BookingModal from "./BookingModal";
 import ContactFormModal from "./ContactFormModal";
 
@@ -100,16 +100,6 @@ export default function ContactSection() {
             >
               <Calendar className="mr-2 h-5 w-5" />
               Book a Meeting
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 min-w-[200px]"
-              data-testid="button-download-resume-footer"
-              onClick={() => console.log("Download resume clicked")}
-            >
-              <Download className="mr-2 h-5 w-5" />
-              Download Resume
             </Button>
           </motion.div>
         </motion.div>

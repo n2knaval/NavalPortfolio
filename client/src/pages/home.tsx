@@ -7,7 +7,6 @@ import PortfolioSection from "@/components/PortfolioSection";
 import ExpertiseGrid from "@/components/ExpertiseGrid";
 import CredentialsSection from "@/components/CredentialsSection";
 import StatsCounter from "@/components/StatsCounter";
-import ThoughtLeadership from "@/components/ThoughtLeadership";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
@@ -32,9 +31,6 @@ export default function Home() {
           <ExpertiseGrid />
         </div>
         <CredentialsSection />
-        <div id="insights">
-          <ThoughtLeadership />
-        </div>
         <div id="contact">
           <ContactSection />
         </div>

@@ -53,7 +53,7 @@ export default function StatsCounter() {
     { value: yearsOfExperience, suffix: "+", label: "Years in Technology & Product" },
     { value: 4, suffix: "", label: "Enterprise Platforms Delivered" },
     { value: 6, suffix: "+", label: "B2C Applications Deployed" },
-    { value: 10, prefix: "$", suffix: "M+", label: "Client Savings Generated" },
+    { value: 6, prefix: "$", suffix: "M", label: "Saved per Year for a Telecom Client" },
     { value: 75, suffix: "%", label: "Reduction in Manual QA Efforts" },
     { value: 1, prefix: "", suffix: "M+", label: "Consumer App Downloads" },
   ];

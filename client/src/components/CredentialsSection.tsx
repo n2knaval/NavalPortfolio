@@ -56,14 +56,14 @@ const credentials = [
   {
     id: "shaaz",
     type: "education",
-    title: "Bachelor of Engineering",
-    subtitle: "Computer Science & Engineering",
+    title: "Bachelor of Technology",
+    subtitle: "Electrical & Electronics Engineering",
     institution: "Shaaz College of Engineering and Technology",
     logo: shaazLogo,
     duration: "2002 - 2006",
     status: "Completed",
     details: [
-      { label: "Field", value: "Computer Science & Engineering" },
+      { label: "Field", value: "Electrical & Electronics Engineering" },
       { label: "Duration", value: "2002 - 2006" },
       { label: "Status", value: "Completed" },
     ],
