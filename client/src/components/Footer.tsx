@@ -17,7 +17,7 @@ export default function Footer() {
             </span>
           </div>
           <p className="text-white/60 text-sm md:text-base">
-            © 2025 Naval Kishore | Crafting Intelligent and Delightful Products
+            © {new Date().getFullYear()} Naval Kishore | Crafting Intelligent and Delightful Products
           </p>
         </motion.div>
       </div>

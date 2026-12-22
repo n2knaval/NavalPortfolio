@@ -50,7 +50,7 @@ export default function StatsCounter() {
   const yearsOfExperience = getYearsOfExperience();
   
   const stats = [
-    { value: yearsOfExperience, suffix: "+", label: "Years in Product Management" },
+    { value: yearsOfExperience, suffix: "+", label: "Years in Technology & Product" },
     { value: 4, suffix: "", label: "Enterprise Platforms Delivered" },
     { value: 6, suffix: "+", label: "B2C Applications Deployed" },
     { value: 10, prefix: "$", suffix: "M+", label: "Client Savings Generated" },

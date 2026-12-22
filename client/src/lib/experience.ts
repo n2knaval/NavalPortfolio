@@ -102,22 +102,22 @@ export const timelineData: TimelineStage[] = [
   },
   {
     id: 3,
-    company: "Encora & Google",
+    company: "Encora (Google Pay)",
     logoUrl: encoraLogo,
     title: "The Problem-Solver",
     subtitle: "Enterprise & Fintech (2019-2021)",
     period: "2019 - 2021",
     description:
-      "Transitioned to enterprise solutions as Project Manager at Encora and Google. Worked on GPay India product, building scalable payment infrastructure and automation platforms for financial services.",
+      "Moved into fintech at Encora as Program Manager for Google Pay. Ran programs across UPI, cards, bill payments, microapps, offers and accessibility, spanning India, Singapore and the USA.",
     roles: [
       {
-        position: "Project Manager",
+        position: "Program Manager",
         startYear: 2019,
         endYear: 2021,
       },
     ],
-    expertise: "Enterprise architecture, fintech platforms, payment systems, project management",
-    impact: "Delivered GPay India product features impacting millions of transactions",
+    expertise: "Fintech platforms, payment systems, partner microapps, program management",
+    impact: "Features for 10M+ users, with microapps volume up 60%",
     gradient: "from-[#0B1B32] to-[#00E0FF]",
   },
   {
@@ -125,18 +125,37 @@ export const timelineData: TimelineStage[] = [
     company: "Qentelli",
     logoUrl: qentelloLogo,
     title: "The Strategist",
-    subtitle: "Enterprise AI & Governance (2021-Present)",
-    period: "2021 - Present",
+    subtitle: "Enterprise AI & Governance (2021-2026)",
+    period: "2021 - 2026",
     description:
-      "As Senior Product Manager at Qentelli, I lead the development of AI-powered governance automation and risk intelligence tools like TED — integrating 50+ enterprise systems to streamline decision-making and ensure compliance.",
+      "Joined as Senior Product Manager and worked as de facto Head of Products. Built two enterprise AI products: TED, which automates governance across 50+ integrations, and autoMagiQ, a no-code AI test automation platform.",
     roles: [
       {
-        position: "Senior Product Manager",
+        position: "Senior Product Manager (de facto Head of Products)",
         startYear: 2021,
+        endYear: 2026,
       },
     ],
     expertise: "Strategy, enterprise AI, governance automation, compliance, executive outcomes",
-    impact: "60% reduction in governance time, 80% faster insights, AI-driven compliance",
+    impact: "60% less governance time with TED and 75% less regression effort with autoMagiQ",
     gradient: "from-[#6C63FF] to-[#0B1B32]",
+  },
+  {
+    id: 5,
+    company: "Quest Global",
+    title: "The Business Owner",
+    subtitle: "AI Programs & P&L (2026-Present)",
+    period: "2026 - Present",
+    description:
+      "Delivery Manager for a global consumer technology account, working as its Delivery Partner. I own the P&L, forecasting and strategic planning for a portfolio across India, the USA and the UK, including AI/ML and payments programs.",
+    roles: [
+      {
+        position: "Delivery Manager (Delivery Partner)",
+        startYear: 2026,
+      },
+    ],
+    expertise: "P&L ownership, AI/ML programs, financial forecasting, account growth",
+    impact: "Business ownership across three countries, with a zero-defect release standard",
+    gradient: "from-[#0B1B32] to-[#6C63FF]",
   },
 ];

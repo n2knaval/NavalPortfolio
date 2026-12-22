@@ -6,8 +6,16 @@ import encoraLogo from "@assets/encora-logo-square_1773221256286.png";
 import qentelloLogo from "@assets/qentelli-original_1773221256285.webp";
 import { getYearsOfExperience } from "@/lib/experience";
 import { Badge } from "@/components/ui/badge";
+import { Building2 } from "lucide-react";
 
-const companyTimeline = [
+const companyTimeline: Array<{
+  company: string;
+  title: string;
+  startYear: number;
+  endYear: number | null;
+  tags: string[];
+  logo?: string;
+}> = [
   {
     company: "Gameloft",
     title: "QA Manager",
@@ -25,8 +33,8 @@ const companyTimeline = [
     logo: twistMobileLogo,
   },
   {
-    company: "Encora & Google",
-    title: "Project Manager",
+    company: "Encora (Google Pay)",
+    title: "Program Manager",
     startYear: 2019,
     endYear: 2021,
     tags: ["B2B Enterprise", "Fintech"],
@@ -36,9 +44,16 @@ const companyTimeline = [
     company: "Qentelli",
     title: "Senior Product Manager",
     startYear: 2021,
-    endYear: null,
+    endYear: 2026,
     tags: ["B2B Enterprise", "AI & Governance"],
     logo: qentelloLogo,
+  },
+  {
+    company: "Quest Global",
+    title: "Delivery Manager",
+    startYear: 2026,
+    endYear: null,
+    tags: ["AI/ML Programs", "P&L"],
   },
 ];
 
@@ -113,7 +128,7 @@ export default function AboutSection() {
                 </div>
                 <div className="bg-card border border-card-border rounded-lg p-4">
                   <p className="text-sm text-muted-foreground mb-1">Companies</p>
-                  <p className="font-heading font-bold text-2xl text-foreground">4</p>
+                  <p className="font-heading font-bold text-2xl text-foreground">{companyTimeline.length}</p>
                 </div>
               </div>
             </motion.div>
@@ -136,7 +151,7 @@ export default function AboutSection() {
               <div className="absolute top-16 left-0 right-0 h-1 bg-gradient-to-r from-[#6C63FF] via-[#00E0FF] to-[#6C63FF] hidden md:block" />
 
               {/* Timeline items */}
-              <div className="grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-5 gap-6 md:gap-4">
                 {companyTimeline.map((item, index) => (
                   <motion.div
                     key={item.company}
@@ -155,12 +170,16 @@ export default function AboutSection() {
                         <h4 className="font-heading font-bold text-sm text-foreground flex-1">
                           {item.company}
                         </h4>
-                        <img 
+                        {item.logo ? (
+                        <img
                           src={item.logo} 
                           alt={item.company}
                           className="h-6 w-6 object-contain flex-shrink-0"
                           data-testid={`logo-${item.company.toLowerCase().replace(/\s+/g, '-')}`}
                         />
+                        ) : (
+                        <Building2 className="h-5 w-5 flex-shrink-0 text-primary" />
+                        )}
                       </div>
                       <p className="text-xs text-muted-foreground font-medium mb-2">
                         {item.title}

@@ -14,11 +14,12 @@ A stunning, responsive personal branding website showcasing Naval Kishore's 18+ 
 ### 2. Leadership Timeline with Company Journey (2x2 Grid Layout)
 - **Component**: `client/src/components/StoryTimeline.tsx`
 - Responsive 2-column grid layout that expands to multiple rows as more roles are added
-- Four career stages with company logos and affiliations:
+- Five career stages with company logos and affiliations:
   - **Stage 1 (2006-2013)**: Gameloft - Game Tester → QA Lead → QA Manager
   - **Stage 2 (2013-2019)**: Twist Mobile India Pvt. Ltd. - "The Scaling Innovator" - Game Producer → Product Head
-  - **Stage 3 (2019-2021)**: Encora & Google - Project Manager (GPay India product)
-  - **Stage 4 (2021-Present)**: Qentelli - Senior Product Manager (Enterprise AI & Governance)
+  - **Stage 3 (2019-2021)**: Encora (Google Pay) - Program Manager
+  - **Stage 4 (2021-2026)**: Qentelli - Senior Product Manager, de facto Head of Products (Enterprise AI & Governance)
+  - **Stage 5 (2026-Present)**: Quest Global - Delivery Manager (AI Programs & P&L)
 - Company logos displayed with proper sizing (16x16 pixels) and padding (p-4)
 - Logos imported from assets:
   - Gameloft: `@assets/gameloft_1773221256285.png`

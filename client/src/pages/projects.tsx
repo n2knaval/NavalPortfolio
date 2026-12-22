@@ -7,6 +7,40 @@ import Navbar from "@/components/Navbar";
 
 const projects = [
   {
+    id: "ted-governance",
+    title: "TED – AI Governance Platform",
+    tagline: "Enterprise AI Governance & Compliance Suite",
+    description:
+      "AI-powered governance automation platform integrating 50+ enterprise systems to streamline decision-making, automate compliance workflows, and ensure regulatory adherence at scale.",
+    tags: ["AI/ML", "B2B", "Enterprise", "Compliance"],
+    status: "Shipped",
+    icon: Brain,
+    color: "#00E0FF",
+    highlights: [
+      "60% reduction in governance processing time",
+      "80% less manual KPI search time",
+      "50+ enterprise system integrations",
+      "5 enterprise customers",
+    ],
+  },
+  {
+    id: "automagiq",
+    title: "autoMagiQ",
+    tagline: "No-Code AI Test Automation Platform",
+    description:
+      "A no-code AI test automation platform that empowers business users to create, manage, and run automated tests and analytics workflows without any coding expertise.",
+    tags: ["AI/ML", "B2B", "No-Code", "QA Automation"],
+    status: "Shipped",
+    icon: FlaskConical,
+    color: "#6C63FF",
+    highlights: [
+      "75% less regression effort",
+      "40% lower infrastructure cost",
+      "Self-service test creation for business users",
+      "6 enterprise customers",
+    ],
+  },
+  {
     id: "vibe-mentors",
     title: "Vibe Mentors",
     tagline: "AI-Powered Mentorship Platform",
@@ -21,40 +55,6 @@ const projects = [
       "Structured mentorship roadmaps & milestones",
       "Real-time session scheduling & tracking",
       "Community-driven knowledge sharing",
-    ],
-  },
-  {
-    id: "ted-governance",
-    title: "TED – AI Governance Platform",
-    tagline: "Enterprise AI Governance & Compliance Suite",
-    description:
-      "AI-powered governance automation platform integrating 50+ enterprise systems to streamline decision-making, automate compliance workflows, and ensure regulatory adherence at scale.",
-    tags: ["AI/ML", "B2B", "Enterprise", "Compliance"],
-    status: "Shipped",
-    icon: Brain,
-    color: "#00E0FF",
-    highlights: [
-      "60% reduction in governance processing time",
-      "80% faster executive insights",
-      "50+ enterprise system integrations",
-      "AI-driven compliance automation",
-    ],
-  },
-  {
-    id: "automagiq",
-    title: "autoMagiQ",
-    tagline: "No-Code AI Test Automation Platform",
-    description:
-      "A no-code AI test automation platform that empowers business users to create, manage, and run automated tests and analytics workflows without any coding expertise.",
-    tags: ["AI/ML", "B2B", "No-Code", "QA Automation"],
-    status: "Shipped",
-    icon: FlaskConical,
-    color: "#6C63FF",
-    highlights: [
-      "75% reduction in QA efforts",
-      "Zero coding required",
-      "Self-service test creation for business users",
-      "Intelligent test case generation",
     ],
   },
   {

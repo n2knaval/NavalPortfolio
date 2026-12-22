@@ -97,7 +97,7 @@ export default function StoryTimeline() {
             </span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            A journey of transformation across three distinct phases
+            A journey of transformation across five distinct chapters
           </p>
         </motion.div>
 

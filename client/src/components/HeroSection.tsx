@@ -43,7 +43,7 @@ export default function HeroSection() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-base md:text-lg text-white/80 mb-12 max-w-3xl mx-auto leading-relaxed"
           >
-            Senior Product Manager with <span className="font-semibold text-[#00E0FF]">{getYearsOfExperience()}+ years</span> building AI platforms, automation systems & consumer experiences across <span className="font-semibold text-white/90">B2B, B2C & Gaming</span>
+            Product leader with <span className="font-semibold text-[#00E0FF]">{getYearsOfExperience()}+ years</span> in technology, building enterprise AI products like TED and autoMagiQ, with experience across <span className="font-semibold text-white/90">B2B, B2C & Gaming</span>
           </motion.p>
 
           <motion.div

@@ -11,8 +11,28 @@ const products = {
         "AI-powered governance automation and compliance suite integrating 50+ enterprise systems to streamline decision-making and ensure regulatory compliance.",
       metrics: [
         "60% reduction in governance time",
-        "80% faster insights",
-        "AI-driven compliance automation",
+        "80% less manual KPI search time",
+        "5 enterprise customers",
+      ],
+    },
+    {
+      title: "autoMagiQ - AI Test Automation Platform",
+      description:
+        "No-code AI test automation platform. Its agents generate tests, run them, repair broken ones and trace root causes.",
+      metrics: [
+        "75% less regression effort",
+        "40% lower infrastructure cost",
+        "6 enterprise customers",
+      ],
+    },
+    {
+      title: "Agentic Commerce for Hospitality",
+      description:
+        "AI booking and commerce platform for premium venues. Headed the product as de facto Head of Products.",
+      metrics: [
+        "GPT-4 and RAG booking assistant",
+        "AI voice bot",
+        "AI dynamic pricing engine",
       ],
     },
     {
@@ -33,16 +53,6 @@ const products = {
         "85% reduction in audit time",
         "99.9% accuracy rate",
         "Real-time inventory tracking",
-      ],
-    },
-    {
-      title: "autoMagiQ - AI Test Automation Platform",
-      description:
-        "No-code AI test automation platform empowering business users to automate testing and analytics without coding expertise.",
-      metrics: [
-        "75% reduction in QA efforts",
-        "Zero coding required",
-        "Self-service test creation",
       ],
     },
   ],
