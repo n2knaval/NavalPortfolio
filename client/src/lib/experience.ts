@@ -44,6 +44,10 @@ import qentelloLogo from "@assets/qentelli-original_1773221256285.webp";
 import encoraLogo from "@assets/encora-logo-square_1773221256286.png";
 import twistMobileLogo from "@assets/image_1773221425397.png";
 
+// Official logo from https://www.questglobal.com/media-kit/ (primary color combination)
+export const questGlobalLogo =
+  "https://www.questglobal.com/wp-content/uploads/2026/02/logo-quest-global-yellow-on-purple-img.svg";
+
 export const timelineData: TimelineStage[] = [
   {
     id: 1,
@@ -143,6 +147,7 @@ export const timelineData: TimelineStage[] = [
   {
     id: 5,
     company: "Quest Global",
+    logoUrl: questGlobalLogo,
     title: "The Business Owner",
     subtitle: "AI Programs & P&L (2026-Present)",
     period: "2026 - Present",
@@ -156,6 +161,6 @@ export const timelineData: TimelineStage[] = [
     ],
     expertise: "P&L ownership, AI/ML programs, financial forecasting, account growth",
     impact: "Business ownership across three countries, with a zero-defect release standard",
-    gradient: "from-[#0B1B32] to-[#6C63FF]",
+    gradient: "from-[#662a53] to-[#662a53]",
   },
 ];

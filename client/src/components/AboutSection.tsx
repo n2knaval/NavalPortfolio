@@ -4,7 +4,7 @@ import gameloftLogo from "@assets/gameloft_1773221256285.png";
 import twistMobileLogo from "@assets/image_1773221425397.png";
 import encoraLogo from "@assets/encora-logo-square_1773221256286.png";
 import qentelloLogo from "@assets/qentelli-original_1773221256285.webp";
-import { getYearsOfExperience } from "@/lib/experience";
+import { getYearsOfExperience, questGlobalLogo } from "@/lib/experience";
 import { Badge } from "@/components/ui/badge";
 import { Building2 } from "lucide-react";
 
@@ -15,6 +15,7 @@ const companyTimeline: Array<{
   endYear: number | null;
   tags: string[];
   logo?: string;
+  wideLogo?: boolean;
 }> = [
   {
     company: "Gameloft",
@@ -54,6 +55,8 @@ const companyTimeline: Array<{
     startYear: 2026,
     endYear: null,
     tags: ["AI/ML Programs", "P&L"],
+    logo: questGlobalLogo,
+    wideLogo: true,
   },
 ];
 
@@ -171,15 +174,18 @@ export default function AboutSection() {
                           {item.company}
                         </h4>
                         {item.logo ? (
-                        <img
-                          src={item.logo} 
-                          alt={item.company}
-                          className="h-6 w-6 object-contain flex-shrink-0"
-                          data-testid={`logo-${item.company.toLowerCase().replace(/\s+/g, '-')}`}
-                        />
-                        ) : (
-                        <Building2 className="h-5 w-5 flex-shrink-0 text-primary" />
-                        )}
+                          <img
+                            src={item.logo}
+                            alt={item.company}
+                            onError={(e) => {
+                              e.currentTarget.style.display = "none";
+                              e.currentTarget.nextElementSibling?.classList.remove("hidden");
+                            }}
+                            className={`h-6 object-contain flex-shrink-0 ${item.wideLogo ? "w-12 rounded-sm" : "w-6"}`}
+                            data-testid={`logo-${item.company.toLowerCase().replace(/\s+/g, '-')}`}
+                          />
+                        ) : null}
+                        <Building2 className={`h-5 w-5 flex-shrink-0 text-primary ${item.logo ? "hidden" : ""}`} />
                       </div>
                       <p className="text-xs text-muted-foreground font-medium mb-2">
                         {item.title}
