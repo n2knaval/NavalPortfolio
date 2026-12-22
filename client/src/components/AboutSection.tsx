@@ -4,7 +4,8 @@ import gameloftLogo from "@assets/gameloft_1773221256285.png";
 import twistMobileLogo from "@assets/image_1773221425397.png";
 import encoraLogo from "@assets/encora-logo-square_1773221256286.png";
 import qentelloLogo from "@assets/qentelli-original_1773221256285.webp";
-import { getYearsOfExperience, questGlobalLogo } from "@/lib/experience";
+import questGlobalLogo from "@assets/quest-global-logo.svg";
+import { getYearsOfExperience } from "@/lib/experience";
 import { Badge } from "@/components/ui/badge";
 import { Building2 } from "lucide-react";
 
@@ -181,7 +182,7 @@ export default function AboutSection() {
                               e.currentTarget.style.display = "none";
                               e.currentTarget.nextElementSibling?.classList.remove("hidden");
                             }}
-                            className={`h-6 object-contain flex-shrink-0 ${item.wideLogo ? "w-12 rounded-sm" : "w-6"}`}
+                            className={`h-6 object-contain flex-shrink-0 ${item.wideLogo ? "w-14 rounded-sm bg-[#662a53] p-1" : "w-6"}`}
                             data-testid={`logo-${item.company.toLowerCase().replace(/\s+/g, '-')}`}
                           />
                         ) : null}

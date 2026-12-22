@@ -43,10 +43,7 @@ import gameloftLogo from "@assets/gameloft_1773221256285.png";
 import qentelloLogo from "@assets/qentelli-original_1773221256285.webp";
 import encoraLogo from "@assets/encora-logo-square_1773221256286.png";
 import twistMobileLogo from "@assets/image_1773221425397.png";
-
-// Official logo from https://www.questglobal.com/media-kit/ (primary color combination)
-export const questGlobalLogo =
-  "https://www.questglobal.com/wp-content/uploads/2026/02/logo-quest-global-yellow-on-purple-img.svg";
+import questGlobalLogo from "@assets/quest-global-logo.svg";
 
 export const timelineData: TimelineStage[] = [
   {
