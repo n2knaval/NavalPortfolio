@@ -9,15 +9,8 @@ import shaazLogo from "@assets/Shaaz-College-Of-Engineering-Technology-Ranga-Red
 import { Eye, X } from "lucide-react";
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 
-function getIPLStatus(): string {
-  const decemberEnd = new Date(2026, 11, 31);
-  const today = new Date();
-  
-  if (today > decemberEnd) {
-    return "Completed";
-  }
-  return "Currently Pursuing";
-}
+// Update by hand once the degree is awarded.
+const MBA_STATUS = "Expected January 2027";
 
 const credentials = [
   {
@@ -27,12 +20,12 @@ const credentials = [
     subtitle: "Institute of Product Leadership",
     institution: "Institute of Product Leadership (IPL)",
     logo: iplLogo,
-    duration: "2024 - 2026",
-    status: getIPLStatus(),
+    duration: "2024 - 2027",
+    status: MBA_STATUS,
     details: [
       { label: "Program", value: "Master of Business Administration in Product Leadership" },
-      { label: "Duration", value: "2024 - 2026" },
-      { label: "Status", value: getIPLStatus() },
+      { label: "Duration", value: "2024 - 2027" },
+      { label: "Status", value: MBA_STATUS },
     ],
     hasModal: false,
   },
